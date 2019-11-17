@@ -1,0 +1,2 @@
+* For Database: Sci-fi, war, space, black box (airplane), submarine radio chatter, communication transcripts, tactical communications, radio intelligence, declassified
+* Linguistics: Interpersonal communication, features of mission specific/tactical communications, paralinguistic features
